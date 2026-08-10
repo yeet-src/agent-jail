@@ -1,3 +1,5 @@
+<!-- yeet:user-friendly-title: Limit agent actions -->
+
 # `agent-jail`
 
 > **A cell for your coding agent.** The kernel decides what it can touch, and you watch it try.
